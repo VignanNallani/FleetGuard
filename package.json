@@ -1,0 +1,22 @@
+{
+  "name": "fleetguard-journey-risk-monitor",
+  "version": "1.0.0",
+  "description": "FleetGuard — Independent educational Journey Risk Monitoring prototype inspired by fleet telematics capabilities.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "telematics",
+    "fleet-monitoring",
+    "journey-risk-management",
+    "geofencing",
+    "haversine"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
